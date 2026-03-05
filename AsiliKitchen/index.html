@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asili Kitchen | Healthy Meals Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>    
+    <div class="Topsection">
+        <nav class="navbar">
+            <div class="LOGO">Asili<span>Kitchen</span></div>
+            <ul class="links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="checkout.html">Checkout (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="hero">
+        <div class="content">
+            <div class="heromain">
+                <h1>FRESH <span>HEALTHY MEALS</span> DELIVERED</h1>
+            </div>
+            <div class="herotext">
+                <p>Experience the best organic cuisine in Kenya. From farm to table, we bring wellness to your doorstep.</p>
+            </div>
+            <div class="buttons">
+                <a href="menu.html" class="btn1">Order Now</a>
+                <a href="about.html" class="btn2">Learn More</a>
+            </div>
+            
+            <div style="margin-top: 30px; background: rgba(255,255,255,0.9); padding: 15px; border-radius: 8px; max-width: 400px;">
+                <p style="color: #333; margin-bottom: 10px; font-weight: bold;">Check Delivery Availability:</p>
+                <div style="display: flex; gap: 10px;">
+                    <input type="text" id="user-location" placeholder="e.g., Westlands, Nairobi" style="flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+                    <button class="btn1" onclick="app.saveLocation()" style="padding: 8px 15px; border: none; cursor: pointer;">Check</button>
+                </div>
+            </div>
+        </div>    
+        <div class="heroimg">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Healthy Salad Bowl">
+        </div>
+    </div>
+
+    <footer class="footer-section">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Asili Kitchen</h4>
+                <p>Kenya's premier platform for ordering healthy, nutritious meals online.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">About Us</a>
+                    <a href="checkout.html">My Cart</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="#">Help Center</a>
+                    <a href="#">orders@asilikitchen.co.ke</a>
+                    <a href="#">0700 123 456</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Asili Kitchen Kenya. Stay Healthy, Eat Fresh.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

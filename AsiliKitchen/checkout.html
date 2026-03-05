@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Asili Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>    
+    <div class="Topsection">
+        <nav class="navbar">
+            <div class="LOGO">Asili<span>Kitchen</span></div>
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="checkout.html" class="active">Checkout (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="persona-section" style="padding-top: 50px; min-height: 80vh;">
+        <div class="persona-container">
+            <div class="profile-card" style="height: fit-content; min-width: 300px;">
+                <div class="profile-header">
+                    <div class="profile-info">
+                        <h2>Your Order</h2>
+                    </div>
+                </div>
+                <div class="profile-body" id="cart-list">
+                    <p>Your cart is empty.</p>
+                </div>
+            </div>
+
+            <div class="persona-text" style="background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                <h2>Delivery Details</h2>
+                <p>Complete your order.</p>
+                
+                <form class="checkout-form" onsubmit="app.processOrder(event)" style="display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
+                    <div>
+                        <label>Full Name</label>
+                        <input type="text" required style="width: 100%; padding: 10px; margin-top: 5px; border:1px solid #ccc;">
+                    </div>
+                    <div>
+                        <label>Delivery Address</label>
+                        <textarea id="checkout-address" required placeholder="Street, Apartment, etc." style="width: 100%; padding: 10px; margin-top: 5px; border:1px solid #ccc;"></textarea>
+                    </div>
+                    <div>
+                        <label>Phone Number</label>
+                        <input type="tel" required placeholder="07..." style="width: 100%; padding: 10px; margin-top: 5px; border:1px solid #ccc;">
+                    </div>
+                    
+                    <hr>
+                    <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem;">
+                        <span>Total:</span>
+                        <span id="cart-total">KES 0</span>
+                    </div>
+
+                    <button type="submit" class="btn1" style="border: none; cursor: pointer; margin-top: 10px; width:100%;">Complete Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-section">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Asili Kitchen</h4>
+                <p>Kenya's premier platform for ordering healthy, nutritious meals online.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">About Us</a>
+                    <a href="checkout.html">My Cart</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="#">Help Center</a>
+                    <a href="#">orders@asilikitchen.co.ke</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Asili Kitchen Kenya. Stay Healthy, Eat Fresh.
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

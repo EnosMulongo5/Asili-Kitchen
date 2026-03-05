@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Asili Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>    
+    <div class="Topsection">
+        <nav class="navbar">
+            <div class="LOGO">Asili<span>Kitchen</span></div>
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="checkout.html">Checkout (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="features-section">
+        <div class="section-header">
+            <h2>Our Healthy Menu</h2>
+            <p>Select your meals below. Prices in Kenyan Shillings (KES).</p>
+        </div>
+        
+        <div class="menu-grid" id="menu-container">
+            
+            <div class="feature-card" style="text-align: left;">
+                <img src="assets/Griiled Chicken Salad.jpg" alt="Grilled Chicken Salad" style="width:100%; height:200px; object-fit:cover; border-radius:5px; margin-bottom:10px;">
+                <h4>Grilled Chicken Salad</h4>
+                <p style="color: #D96704; font-weight: bold; margin-bottom: 10px;">KES 850</p>
+                <button class="btn1" onclick="app.addToCart(1)">Add to Cart</button>
+            </div>
+
+            <div class="feature-card" style="text-align: left;">
+                <img src="assets/Avocado & Quinoa Bowl.jpg" alt="Avocado & Quinoa Bowl" style="width:100%; height:200px; object-fit:cover; border-radius:5px; margin-bottom:10px;">
+                <h4>Avocado & Quinoa Bowl</h4>
+                <p style="color: #D96704; font-weight: bold; margin-bottom: 10px;">KES 950</p>
+                <button class="btn1" onclick="app.addToCart(2)">Add to Cart</button>
+            </div>
+
+            <div class="feature-card" style="text-align: left;">
+                <img src="assets/Swahili Fish Curry.jpg" alt="Swahili Fish Curry" style="width:100%; height:200px; object-fit:cover; border-radius:5px; margin-bottom:10px;">
+                <h4>Swahili Fish Curry</h4>
+                <p style="color: #D96704; font-weight: bold; margin-bottom: 10px;">KES 1200</p>
+                <button class="btn1" onclick="app.addToCart(3)">Add to Cart</button>
+            </div>
+
+            <div class="feature-card" style="text-align: left;">
+                <img src="assets/Vegan Bean Stew.jpg" alt="Vegan Bean Stew" style="width:100%; height:200px; object-fit:cover; border-radius:5px; margin-bottom:10px;">
+                <h4>Vegan Bean Stew</h4>
+                <p style="color: #D96704; font-weight: bold; margin-bottom: 10px;">KES 600</p>
+                <button class="btn1" onclick="app.addToCart(4)">Add to Cart</button>
+            </div>
+
+            <div class="feature-card" style="text-align: left;">
+                <img src="assets/Tropical Fruit Smoothie.jpg" alt="Tropical Fruit Smoothie" style="width:100%; height:200px; object-fit:cover; border-radius:5px; margin-bottom:10px;">
+                <h4>Tropical Fruit Smoothie</h4>
+                <p style="color: #D96704; font-weight: bold; margin-bottom: 10px;">KES 450</p>
+                <button class="btn1" onclick="app.addToCart(5)">Add to Cart</button>
+            </div>
+
+            <div class="feature-card" style="text-align: left;">
+                <img src="assets/Grilled Tilapia & Ugali.jpg" alt="Grilled Tilapia & Ugali" style="width:100%; height:200px; object-fit:cover; border-radius:5px; margin-bottom:10px;">
+                <h4>Grilled Tilapia & Ugali</h4>
+                <p style="color: #D96704; font-weight: bold; margin-bottom: 10px;">KES 1100</p>
+                <button class="btn1" onclick="app.addToCart(6)">Add to Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer-section">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Asili Kitchen</h4>
+                <p>Kenya's premier platform for ordering healthy, nutritious meals online.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="menu.html">Our Menu</a>
+                    <a href="about.html">About Us</a>
+                    <a href="checkout.html">My Cart</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="#">Help Center</a>
+                    <a href="#">orders@asilikitchen.co.ke</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Asili Kitchen Kenya. Stay Healthy, Eat Fresh.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
